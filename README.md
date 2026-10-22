@@ -1,45 +1,112 @@
-<!-- ##### Education:
+## Learning log
 
-1. [ SMK Telkom Makassar ](https://smktelkom-mks.sch.id/) | RPL (Software engineering) | Makassar `2022-2024`
-
-##### Achivement: [My Certificate]()
-( actually all my certificates is my bootcamp 😎😎👌 ) -->
-<div align=center>
-  <img width="400" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3gxbmM5anp4aGlyZmtlMjUxeXF4ZThkZWpvZDFndzV6dHRuYjhneiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7buh8WbaZLupolXi/giphy.gif"  />
-</div>
-<h1 align="center">Hi 👋, I'm Shaquille Rashaun Sahl Tamrin</h1>
-<h3 align="center">Just A Newbie Backend From Indonesia</h3>
-
-<!-- <img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/users/1708816/screenshots/15637256/media/f9826f0af8a49462f048262a8502035b.gif"> !-->
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mathqnadev&label=Profile%20views&color=0e75b6&style=flat" alt="mathqnadev" /> </p>
-
-- 🔭 see my waifu's web -> [waifu](https://waifuid.com)
-
-- 🌱 I'm currently learning **Next.JS, Python, etc**
-
-- 👨‍💻 All of my projects are available [shaq.work/work](https://www.shaq.work/work)
-
-- 📫 How to reach me **mathqna.project@gmail.com** or **shaqy9center@gmail.com**
-
-- ⚡ Fun fact **I have high curiosity about programming languages**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/mathqnadev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="mathqnadev" height="30" width="40" /></a>
-<a href="https://dev.to/mathqnadev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="mathqnadev" height="30" width="40" /></a>
-<a href="https://twitter.com/rashaun63914" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="mathqnadev" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/shaquille-rashaun-sahl-tamrin-22a897264/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shaquille rashaun" height="30" width="40" /></a>
-<a href="https://codesandbox.com/mathqnadev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="mathqnadev" height="30" width="40" /></a>
-<a href="https://instagram.com/shaqy9" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shaqy9" height="30" width="40" /></a>
-<a href="https://discord.gg/Shaq#4597" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Shaq#4597" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=mathqnadev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F113078339%3Fu%3Ded8880a4e99b720a6469d985354dd76195d1550d%26v%3D4" alt="mathqnadev hero visual" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a>  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+**Shaquille Rashaun Sahl Tamrin** · Frontend or full-stack engineer
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mathqnadev&show_icons=true&locale=en&layout=compact" alt="mathqnadev" /></p>
+## Currently learning
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mathqnadev&show_icons=true&locale=en" alt="mathqnadev" /></p>
+> Web Backend Developer. I can work well with a team, and also like to learn new things 
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mathqnadev&" alt="mathqnadev" /></p>
+**Learning next**
+
+- JavaScript
+- HTML
+- CSS
+
+📍 Based in **Indonesia** · 🏢 Working at **kaladipa** · 🌐 [Website](https://shaq.work) · 👥 **25** followers · **30** following
+
+## Tools I’m practicing
+
+- **JavaScript** · 54%
+- **HTML** · 19%
+- **CSS** · 5%
+- **Blade** · 5%
+- **PHP** · 5%
+- **SCSS** · 5%
+- **Less** · 2%
+- **Python** · 1%
+
+## Projects in progress
+
+<details>
+<summary><b>ramalWajahAi</b> · JavaScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 2 · 🍴 0
+
+[View repository](https://github.com/MathQnADEV/ramalWajahAi)
+</details>
+
+<details>
+<summary><b>kuliah-pemrograman-web</b> · Blade</summary>
+
+Mata kuliah Pemograman Web Semester 3, Universitas Negeri Makassar<br/>
+⭐ 1 · 🍴 2
+
+[View repository](https://github.com/MathQnADEV/kuliah-pemrograman-web)
+</details>
+
+<details>
+<summary><b>UKK_HOTEL_HEBAT</b> · JavaScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
+
+[View repository](https://github.com/MathQnADEV/UKK_HOTEL_HEBAT)
+</details>
+
+<details>
+<summary><b>MathQnADEV</b> · open source</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
+
+[View repository](https://github.com/MathQnADEV/MathQnADEV)
+</details>
+
+<details>
+<summary><b>test</b> · open source</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
+
+[View repository](https://github.com/MathQnADEV/test)
+</details>
+
+<details>
+<summary><b>TicTacToe-HTML-CSS-JS</b> · JavaScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
+
+[View repository](https://github.com/MathQnADEV/TicTacToe-HTML-CSS-JS)
+</details>
+
+## Progress so far
+
+- **Current streak:** 0 days
+- **Longest streak:** 26 days
+- **Active days:** 105 days
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=mathqnadev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F113078339%3Fu%3Ded8880a4e99b720a6469d985354dd76195d1550d%26v%3D4" alt="mathqnadev stats visual" />
+</p>
+
+## Learning streak
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mathqnadev&theme=zen" alt="mathqnadev contribution activity" />
+</p>
+
+## Say hello
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=mathqnadev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F113078339%3Fu%3Ded8880a4e99b720a6469d985354dd76195d1550d%26v%3D4" alt="mathqnadev social visual" />
+</p>
+
+<a href="https://github.com/mathqnadev">GitHub</a> · <a href="https://shaq.work">Website</a>
+
+<p align="center"><sub>Shaquille Rashaun Sahl Tamrin · Learning profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
