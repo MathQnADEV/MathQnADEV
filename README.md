@@ -20,7 +20,7 @@
 
 ## Progress so far
 
-- **Current streak:** 0 days
+- **Current streak:** - days
 - **Longest streak:** 26 days
 - **Active days:** 105 days
 
