@@ -18,11 +18,6 @@
 
 📍 Based in **Indonesia** · 🏢 Working at **kaladipa** · 🌐 [Website](https://shaq.work) · 👥 **25** followers · **30** following
 
-## Progress so far
-
-- **Current streak:** - days
-- **Longest streak:** 26 days
-- **Active days:** 105 days
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=mathqnadev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F113078339%3Fu%3Ded8880a4e99b720a6469d985354dd76195d1550d%26v%3D4" alt="mathqnadev stats visual" />
