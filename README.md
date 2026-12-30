@@ -6,6 +6,10 @@
 
 **Shaquille Rashaun Sahl Tamrin** · Frontend or full-stack engineer
 
+## Currently Working
+- CTO at PT Marviro Export Indonesia
+- CO-Founder at Kaladipa Technology
+
 ## Currently learning
 
 > Web Backend Developer. I can work well with a team, and also like to learn new things 
