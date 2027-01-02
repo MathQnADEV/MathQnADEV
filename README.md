@@ -44,7 +44,7 @@ Halo! Aku **Shaquille Rashaun Sahl Tamrin** (`MathQnADEV`).
 | Role | Organization | Focus |
 | :--- | :--- | :--- |
 | **CO-FOUNDER** | [Kaladipa Technology](https://kaladipa.id.com) | I drive the technical vision and execution of custom digital solutions that empower businesses to scale |
-| **[CTO]** | [PT Marviro Ekspor Indonesia](https://www.marviroeksporindonesia.com) | leading scalable SaaS platforms, robust enterprise management systems, and intelligent business automation |
+| **CTO** | [PT Marviro Ekspor Indonesia](https://www.marviroeksporindonesia.com) | leading scalable SaaS platforms, robust enterprise management systems, and intelligent business automation |
 
 ---
 
