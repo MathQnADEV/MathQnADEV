@@ -1,6 +1,6 @@
 <!-- 1. BANNER GIF ANIME (Ganti URL dengan link langsung .gif dari Tenor/Giphy, atau upload file .gif ke repo kamu lalu pakai ./nama-file.gif) -->
 <p align="center">
-  <img src="https://media.tenor.com/GANTI_DENGAN_LINK_GIF_ANIME_KAMU.gif" width="100%" alt="Anime Banner" />
+  <img src="https://media.tenor.com/jUe2J8hH3YEAAAAi/shun-tokisakikurumi.gif" alt="Anime Banner" />
 </p>
 
 <!-- 2. HEADER SAPAAN (Open-source: readme-typing-svg oleh DenverCoder1) -->
@@ -14,25 +14,25 @@
 
 ### 👋 About Me
 
-Halo! Aku **Shaqil** (`MathQnADEV`).
+Halo! Aku **Shaquille Rashaun Sahl Tamrin** (`MathQnADEV`).
 
-- 🔭 **Currently working on:** `[Isi Project Utama yang Sedang Dikerjakan]`
-- 🌱 **Currently learning:** `[Isi Tech Stack / Topik yang Lagi Dipelajari]`
-- 💬 **Ask me about:** `[Isi Keahlian Utama Kamu]`
+- 🔭 **Currently working on:** `idk xd...`
+- 🌱 **Currently learning:** `Rust, Quant, AI`
+- 💬 **Ask me about:** `Research AI, cyber security, SaaS, anything just ask me ehe`
 
 ### 📫 Reach Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/USERNAME_LINKEDIN_KAMU" target="_blank">
+  <a href="https://www.linkedin.com/in/shaquille-rashaun-sahl-tamrin-22a897264" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:EMAIL_KAMU@gmail.com">
+  <a href="mailto:mathqna.project@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://kaladipa.tech" target="_blank">
+  <a href="https://shaq.work" target="_blank">
     <img src="https://img.shields.io/badge/Website-0F172A?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
   </a>
-  <a href="https://instagram.com/USERNAME_IG_KAMU" target="_blank">
+  <a href="https://instagram.com/shaqy9" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
@@ -43,16 +43,8 @@ Halo! Aku **Shaqil** (`MathQnADEV`).
 
 | Role | Organization | Focus |
 | :--- | :--- | :--- |
-| **[Role 1]** | [[Nama Tempat 1]](https://link1.com) | [Fokus Utama 1, mis. Full-stack & AI Agents] |
-| **[Role 2]** | [[Nama Tempat 2]](https://link2.com) | [Fokus Utama 2, mis. Research & Development] |
-
----
-
-### 🏆 Achievements
-
-- 🥇 `[Isi Achievement / Penghargaan 1]`
-- 🚀 `[Isi Achievement / Project Highlight 2]`
-- 📜 `[Isi Sertifikasi / Kontribusi Open-Source 3]`
+| **CO-FOUNDER** | [Kaladipa Technology](https://kaladipa.id.com) | I drive the technical vision and execution of custom digital solutions that empower businesses to scale |
+| **[CTO]** | [PT Marviro Ekspor Indonesia](https://www.marviroeksporindonesia.com) | leading scalable SaaS platforms, robust enterprise management systems, and intelligent business automation |
 
 ---
 
